@@ -13,3 +13,5 @@ This practical demonstrates fundamental Git workflows.
 This project demonstrates basic Git operations.
 
 Git workflows include branching, merging and tagging.
+
+This project demonstrates basic Git operations.
